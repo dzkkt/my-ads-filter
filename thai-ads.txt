@@ -77,6 +77,85 @@
 ||pubads.g.doubleclick.net^$domain=matichon.co.th
 ||securepubads.g.doubleclick.net/gampad/ads*$domain=khaosod.co.th
 !
+! --- 1.6 SupJav.com ad networks & player ads ------------------
+! Top-level ad slots / smartpop / popunder networks
+||greentrafsa.com^
+||whitetrafsa.com^
+||mnaspm.com^
+||mayzaent.com^
+||bluetrafficstream.com^
+||superchatlive.com^
+||pinkyplayground.org^
+||doppiocdn.com^
+||djsalcbhew47.lol^
+||tapioni.com^$script
+||exoclick.com^
+||rtmark.net^
+||tsyndicate.com^
+||runative-syndicate.com^
+||traffichaus.com^
+||strip-chat.me^
+||sabtpledge.com^
+||gamesfactory.org^
+||rfghjm.org^
+||ytrew.org^
+!
+! --- Player ad networks / popunder / VAST ---------------------
+||llvpn.com^
+||484r.com^
+||luugy.com^
+||405kk.com^
+||adsco.re^
+||displayvertising.com^
+||acscdn.com^$script
+||ellanpogies.com^
+||usrpubtrck.com^
+||vinnyvower.cfd^
+||replod.setaechieftyindabas.cfd^
+||mulchimbiber.com^
+||conermoocher.com^
+||magsrv.com^
+||deductgreedyheadroom.com^
+||conjecturalair-shiponce.com^
+||chaliceguzzlerlandlord.com^
+||periodpennavigation.com^
+||ads-twitter.com^
+||connatix.com^
+||ingage.tech^
+||nez41tcezv8xy6zllk9cnm.cfd^
+||d3mzokty951c5w.cloudfront.net^
+||x5wte2fg4b8n29j4jqt4ulntfxuh2f46.rest^
+||zripuzonhtuh.de^
+||pncloudfl.com^
+||acnofmfu.in^
+! VOE push/chat ad network rotates domains but keeps these paths
+/azxbtif/
+/subwixk
+/gripimn/
+/gryahsa
+||ueuee.com^
+||axgbr.com^
+||gajukogyxywahu.com^
+||vtrk-auc86.com^
+||aichouphaugn.com^
+||onclckstr.com^
+||bestcrongreenfunnel.com^
+||ahmybid.net^
+||tybacogytygogi.com^
+||findmycams.live^
+||dwarfydipso.cyou^
+||stchpads.co^
+||dangsbearded.rest^
+||dodletchafers.cyou^
+||animatehersir.click^
+||reyokedlactide.cfd^
+||rushloiters.qpon^
+!
+! --- Luminscdn (LUC server) local ad scripts ------------------
+||luminscdn.xyz/js/jdadbl.js$script
+||luminscdn.xyz/js/dnsads.js$script
+||luminscdn.xyz/js/pop.js$script
+!
 ! ============================================================
 !  2. GENERIC COSMETIC
 !     Generic .ads hider; may hide real content on sites outside this
@@ -215,6 +294,7 @@ speed-manga.com##div.kln, div.dessert-frame, div.tt_bfx
 story.xn--72c8cbhnqt2b5aq9gce9he.com##div.lrs-banner, div.lrs-bwrap, div.lrs-bb, article.lrs-paper > section:has(a[href*="javsubhd.com"])
 ! Formerly: anime-suba.com, anime-zuzu.com, animesusu.com
 suba-anime.com##div.white_content2, div.white_content3, div.white_content02, div.white_content03, div.figure02, div#light, div.img01 > a
+supjav.com##div.movv-ad
 thai-hentai.com##div#speed_sponser, div#sticky-ads-bottom, div.col-md-6 > a[href^="http"]:not([href*="thai-hentai.com"])
 toomtam-manga.com##div.dessert-frame
 toonhunter.com##div.kln, div.ads-info, div.th-ban
@@ -244,3 +324,20 @@ onlysubthai.com##div.banner-ads-overlay
 rakhuay.com,golgiblub.com###popup-layer
 ! block window.open popups from player ad clicks
 onlysubthai.com,rakhuay.com,golgiblub.com,javdoob.com,moji.team-indy.net##+js(nowoif)
+!
+! --- SupJav.com players (evsishere / vvaassjjav / streamtape / allisonargueworker / luminscdn) ---
+! Player frames: hide anti-adblock / ad overlay containers
+evsishere.xyz##div#adbd, div#advert1, div[style*="2147483647"]
+luminscdn.xyz##div[oncontextmenu="return false"], div#adbd, div.kvadq
+streamtape.com##.adblockblock, .plyr__ads
+! VOE: loading logo overlay covers the play button; hide it so clicks reach the player
+allisonargueworker.com##div.spin
+! Block window.open popups/popunders from SupJav pages and players
+supjav.com##+js(nowoif)
+evsishere.xyz##+js(nowoif)
+vvaassjjav.xyz##+js(nowoif)
+streamtape.com##+js(nowoif)
+allisonargueworker.com##+js(nowoif)
+luminscdn.xyz##+js(nowoif)
+! LUC/Lulustream: stop anti-adblock detector from removing the player
+luminscdn.xyz##+js(set-constant, justDetectAdblock, emptyObj)
