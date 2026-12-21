@@ -10,7 +10,7 @@
 
 | List | Description | Works with | Install | Direct link |
 |:---:|---|---|:---:|:---:|
-| **My Ads Filter** | บล็อกโฆษณาวิดีโอ แบนเนอร์ ป๊อปอัป แถบลอย และลิงก์ย่อบนเว็บไทย | ![uBO](https://img.shields.io/badge/uBO-Full-F5A623?style=flat-square) ![AdGuard](https://img.shields.io/badge/AdGuard-Most-2F9E44?style=flat-square) ![Brave](https://img.shields.io/badge/Brave-Basic-FB542B?style=flat-square) ![ABP](https://img.shields.io/badge/ABP-Basic-CE2722?style=flat-square) | [ติดตั้ง](#user-content-install) | [Raw][raw] |
+| **My Ads Filter** | บล็อกโฆษณาวิดีโอ แบนเนอร์ ป๊อปอัป แถบลอย และลิงก์ย่อบนเว็บไทย | ![uBO](https://img.shields.io/badge/uBO-Full-F5A623?style=flat-square) ![AdGuard](https://img.shields.io/badge/AdGuard-Most-2F9E44?style=flat-square) ![Brave](https://img.shields.io/badge/Brave-Basic-FB542B?style=flat-square) ![ABP](https://img.shields.io/badge/ABP-Basic-CE2722?style=flat-square) | [ติดตั้ง](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt&title=my%20ads%20filter) | [Raw][raw] |
 
 [raw]: https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt
 
