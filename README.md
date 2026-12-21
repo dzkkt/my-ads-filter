@@ -79,10 +79,11 @@ https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt
 
 | Type | Count | What it does |
 |---|---:|---|
-| Network | 10 | บล็อกวิดีโอ/VAST, ภาพโฆษณา, สคริปต์โฆษณา, ป๊อปอัป และลิงก์ย่อ |
+| Network | 44 | บล็อกวิดีโอโฆษณา/VAST, ป้ายและภาพโฆษณา, สคริปต์โฆษณา, ป๊อปอัป และลิงก์ย่อ |
 | Site-specific cosmetic | 100 | ซ่อนแบนเนอร์ แถบลอย ป๊อปอัป และคุกกี้บน 101 โดเมน |
+| Player-host rules | 5 | ซ่อนโฆษณา/ป๊อปอัปใน player iframe (`onlysubthai.com`, `rakhuay.com`, `golgiblub.com`, `javdoob.com`, `moji.team-indy.net`) + `nowoif` |
 | Generic + exception | 2 | `##div.ads` และข้อยกเว้นสำหรับ MediaFire |
-| **Total** | **112** | **ครอบคลุม 101 โดเมน** |
+| **Total** | **151** | **ครอบคลุม 101 โดเมน + 5 player hosts** |
 
 ## 🐞 แจ้งปัญหา / ขอเพิ่มเว็บ
 
@@ -95,7 +96,7 @@ https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt
 
 ## 📌 หมายเหตุ
 
-- **แนะนำ uBlock Origin** — รองรับกฎขั้นสูงครบที่สุด; AdGuard รองรับกฎส่วนใหญ่; Brave Shields และ Adblock Plus อาจข้ามกฎ `$redirect` ใน network rules
+- **แนะนำ uBlock Origin** — รองรับกฎขั้นสูงครบที่สุด (รวม `$redirect=noop-1s.mp4` และ `+js(nowoif)`); AdGuard รองรับกฎส่วนใหญ่; Brave Shields และ Adblock Plus อาจข้ามกฎ `$redirect` ทำให้ video-ad บางตัวถูกบล็อกแต่ player อาจไม่ข้ามไปเล่นเนื้อหาเอง
 - ใช้ร่วมกับ EasyList / uBO filters ได้ตามปกติ
 - กฎเฉพาะเว็บอาจล้าสมัยเมื่อเว็บเปลี่ยนโครงสร้าง — แจ้งผ่าน Issue ได้
 - repo นี้มีเฉพาะไฟล์ตัวกรอง ไม่มีสคริปต์หรือโปรแกรมให้รัน

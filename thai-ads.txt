@@ -8,13 +8,51 @@
 !
 ! ============================================================
 !  1. NETWORK RULES
-!     Re-collected 2026-12-21: kept only rules confirmed on sites
-!     in this list; unsupported rules were removed.
+!     Re-audited 2026-12-21 with live playback tests. Video-ad and
+!     player-overlay rules removed in the first cleanup were restored
+!     and extended to the hosts found on the same sites.
 ! ============================================================
 !
 ! --- 1.1 Video ads -------------------------------------------
-||cdend.com^$media,redirect=noop-1s.mp4,third-party,domain=anime-you.com
+! Pre-roll / in-player ad videos (redirect gives players a 1s no-op clip so
+! they can move on to the real video instead of stalling on an error).
+||cdend.com^$media,redirect=noop-1s.mp4,third-party
+||googles.video^$media,redirect=noop-1s.mp4,third-party
+||2499hd.com^$media,redirect=noop-1s.mp4,third-party
+||allmp4.pro/assets/*.mp4$media,redirect=noop-1s.mp4
+||taroplayth.com/*.mp4$media,redirect=noop-1s.mp4
 ||sv1.cdnbm168.xyz^$media,redirect=noop-1s.mp4,third-party,domain=allinhd.co
+!
+! Video ad banners / ad clips on the site's own player hosts
+||playhubconnect.com^$media,third-party
+/bn/alternative/*$media
+||static.a-ads.com^$media
+||onlysubthai.com/video/*.mp4$media
+||rakhuay.com/uploads/*.mp4$media
+||golgiblub.com/uploads/*.mp4$media
+||proxyplayerth.com/images/banners/*.mp4$media
+||av-kuy.com/uploads/*.mp4$media
+||opuree.com/ads/vast/*.mp4$media
+||sc24.com/wp-content/uploads/*.mp4$media,redirect=noop-1s.mp4
+||videos.cdnstorage-1.top^$media,third-party,redirect=noop-1s.mp4
+||pgk44d.net/*.mp4$media,redirect=noop-1s.mp4
+||vfs.travapo.com^$media,redirect=noop-1s.mp4,third-party
+||cameron-srva.com^$media,redirect=noop-1s.mp4,third-party
+||moji.team-indy.net/88.mp4$media
+||javcub.org/wp-content/uploads/*.mp4$media
+||javcub.org/wp-content/uploads/*.webm$media
+||eroge.thai-hentai.com/banner/*$media
+||eroge.thai-hentai.com/banner/*$image
+!
+! VAST / ad-schedule XML and player ad APIs
+/ad-data/*.xml$xmlhttprequest
+/adsbanner/VastAdVideo*.xml$xmlhttprequest
+/wp-content/uploads/mvast.xml$xmlhttprequest
+/api/ads-global-*$xmlhttprequest
+||avjavlive.com^$xmlhttprequest
+!
+! Startup banner ads inside player iframes
+||1av-jav.com/Spot-b/*$image
 !
 ! --- 1.2 Ad images -------------------------------------------
 ||image.cdend.com^$image
@@ -29,6 +67,15 @@
 ||cutt.ly/sbgool$all
 ||cutt.ly^$popup
 ||sbogool.org^$all
+!
+! --- 1.5 News-site video ads --------------------------------
+! Taboola VPAID + Google video-ad requests. IMA/GPT itself is kept
+! because blocking it can stop the site's own news video player.
+||vidstat.taboola.com/vpaid/*
+||ad.vidverto.io^$script
+||cdn.vidverto.io^$media
+||pubads.g.doubleclick.net^$domain=matichon.co.th
+||securepubads.g.doubleclick.net/gampad/ads*$domain=khaosod.co.th
 !
 ! ============================================================
 !  2. GENERIC COSMETIC
@@ -56,7 +103,7 @@ mediafire.com#@#div.ads
 1668manga.com##div.kln
 ! Formerly: 24-hd.com, 24-hdmovie.com
 24-hdr.com##div.adcen, aside.ad, div.adhl, div.adl, div.content-site
-24-jav.com##div.only-cen, div.server
+24-jav.com##div.only-cen, div.server, div.bcm-ads, div#custom-promo-popup-overlay, button.btn-skip
 ! Formerly: 24hd.net
 24hd.today##div.elementor-widget-image:has(a[href^="http"]:not([href*="24hd.today"]))
 ! Formerly: 25-hd.com
@@ -95,7 +142,7 @@ avkuy.com##div#ads_03, div#ads_04, div#ads_05, div#ads_06, div#ads_07, div#ads_0
 avkuy.net##div.b-ads, div.ads-banner
 ! Formerly: avsubthai.com, avsubthai.men, avsubth.com
 avsubthai.website##div#ads-header, div#ads-slide, div#ads-single
-avxee.com##div#ads_01, div#ads_02, div#ads_03, div#ads_04, div#ads_05, center
+avxee.com##div#ads_01, div#ads_02, div#ads_03, div#ads_04, div#ads_05, div.floating_content, center
 ! Formerly: baan-series.org
 baan-series.net##.ad-row, .ad-box
 black-manga.com##div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3, div.center_blackmanga
@@ -125,7 +172,7 @@ hentaithai.net##div.banner-viewport, div.banner-viewport-side
 hit-anime.com###watch-btn, .watch-bnn, div#head_ads, div#adsR, div#ads_bottom
 javcub.org##div.floating_content, center
 javded.org##div.floating_content, center
-javmost2.video##div.only-cen
+javmost2.video##div.only-cen, div.bcm-ads, div#custom-promo-popup-overlay, button.btn-skip
 javwow.com##div.banner-grid-container, div#ads_02, div#ads_03, div#ads_04, div#ads_05, div#ads_06, div#ads_08, div#ads_09
 javyed.org##div.floating_content, center
 khaosod.co.th##div.pdpa-wrapper, div.ads_position_wrapper
@@ -168,7 +215,7 @@ speed-manga.com##div.kln, div.dessert-frame, div.tt_bfx
 story.xn--72c8cbhnqt2b5aq9gce9he.com##div.lrs-banner, div.lrs-bwrap, div.lrs-bb, article.lrs-paper > section:has(a[href*="javsubhd.com"])
 ! Formerly: anime-suba.com, anime-zuzu.com, animesusu.com
 suba-anime.com##div.white_content2, div.white_content3, div.white_content02, div.white_content03, div.figure02, div#light, div.img01 > a
-thai-hentai.com##div#speed_sponser, div.col-md-6 > a[href^="http"]:not([href*="thai-hentai.com"])
+thai-hentai.com##div#speed_sponser, div#sticky-ads-bottom, div.col-md-6 > a[href^="http"]:not([href*="thai-hentai.com"])
 toomtam-manga.com##div.dessert-frame
 toonhunter.com##div.kln, div.ads-info, div.th-ban
 up-manga.com##div.center_upmanga, div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3
@@ -179,3 +226,21 @@ xn--42c3ewb3b.com##center, div.side-skyscraper, a#ad-overlay
 xn--72c9a2acwqrc6b9as0ie8hf.com##section#block-8, section#block-9, section#block-10
 ! Formerly: cartoon-th.com, zen-manga.com
 zen-manga.net##div.kln, div.dessert-frame
+
+!
+! ============================================================
+!  4. PLAYER HOSTS (third-party iframes)
+!     Applied inside the player frame, not the page that embeds it.
+! ============================================================
+! moji.team-indy.net player (anime-you.com): overlay popup + VPAID ad UI
+moji.team-indy.net###overlay, .vast-blocker, #adSkipButton, .vjs-vast-label
+! dob.javdoob.com player (avj-th.com): startup banner ads around the play gate
+javdoob.com##div#startupBanners
+! onlysubthai.com player (javwow.com, javded.org): in-player banner ad
+! (keep .banner-ads-close-all clickable; blocking image.cdend.com removes the
+!  pre-roll automatically through the player's own image error handler)
+onlysubthai.com##div.banner-ads-overlay
+! rakhuay.com / golgiblub.com player (javcub.org, avxee.com): popup ad layer
+rakhuay.com,golgiblub.com###popup-layer
+! block window.open popups from player ad clicks
+onlysubthai.com,rakhuay.com,golgiblub.com,javdoob.com,moji.team-indy.net##+js(nowoif)
