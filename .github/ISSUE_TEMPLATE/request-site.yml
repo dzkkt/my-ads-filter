@@ -1,0 +1,58 @@
+name: Request a new site
+description: ขอเพิ่มเว็บไซต์ไทยที่ยังไม่มีในลิสต์
+title: "[Site request] "
+labels: ["site-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ขอเพิ่มเว็บที่ยังไม่มีอยู่ใน [SITES.md](https://github.com/dzkkt/my-ads-filter/blob/main/SITES.md) เท่านั้น
+        กรุณาแนบ URL หน้าเว็บจริงที่มีโฆษณาเพื่อให้ตรวจสอบได้
+  - type: input
+    id: site_url
+    attributes:
+      label: URL เว็บไซต์
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: input
+    id: sample_url
+    attributes:
+      label: URL หน้าตัวอย่างที่มีโฆษณา
+      description: หน้าแรก หน้าดูวิดีโอ หน้าอ่านการ์ตูน ฯลฯ
+      placeholder: https://example.com/watch/...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: หมวดของเว็บ
+      options:
+        - หนัง & ซีรีส์
+        - อนิเมะ
+        - มังงะ & โดจิน
+        - ข่าว & ทีวี
+        - ผู้ใหญ่ 18+
+        - อื่น ๆ
+    validations:
+      required: true
+  - type: textarea
+    id: ad_details
+    attributes:
+      label: ลักษณะโฆษณา / ตำแหน่งที่พบ
+      description: เช่น แบนเนอร์พนัน, ป๊อปอัป, แถบลอยติดขอบจอ, วิดีโอคั่นก่อนเล่น
+      placeholder: อธิบายสั้น ๆ ว่าพบโฆษณาแบบไหนที่ตำแหน่งใด
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: ภาพหน้าจอ (ไม่บังคับ)
+      description: ลากไฟล์ภาพมาวางในช่องนี้
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: ตรวจสอบเบื้องต้นแล้ว
+      options:
+        - label: ตรวจสอบใน SITES.md แล้วว่าเว็บนี้ยังไม่มีในลิสต์
+          required: true

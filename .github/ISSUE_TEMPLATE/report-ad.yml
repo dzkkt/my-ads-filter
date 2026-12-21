@@ -1,0 +1,74 @@
+name: Report unblocked ad / broken page
+description: แจ้งโฆษณาที่ยังไม่ถูกบล็อก หรือหน้าเว็บแสดงผลผิดปกติ
+title: "[Report] "
+labels: ["report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ขอบคุณที่ช่วยรายงาน! กรุณาแนบ URL หน้าเว็บและรายละเอียดให้ครบเพื่อให้ตรวจสอบได้เร็วขึ้น
+  - type: input
+    id: page_url
+    attributes:
+      label: URL หน้าเว็บที่มีปัญหา
+      placeholder: https://example.com/watch/...
+    validations:
+      required: true
+  - type: dropdown
+    id: adblocker
+    attributes:
+      label: Ad blocker ที่ใช้
+      options:
+        - uBlock Origin
+        - AdGuard
+        - Brave Shields
+        - Adblock Plus
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: เบราว์เซอร์ / เวอร์ชัน (ไม่บังคับ)
+      placeholder: Chrome 143, Firefox 145, Edge 143, ...
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: ประเภทปัญหา
+      options:
+        - โฆษณายังแสดง (unblocked ad)
+        - ป๊อปอัป / แท็บเด้ง
+        - วิดีโอโฆษณา / VAST
+        - แถบลอย / sticky / floating
+        - แบนเนอร์คุกกี้ / consent
+        - หน้าเว็บเพี้ยนหรือวิดีโอเล่นไม่ได้ (broken layout / video)
+        - อื่น ๆ
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: รายละเอียดและขั้นตอนให้เห็นปัญหา
+      description: ระบุตำแหน่งโฆษณา, ขั้นตอนกดเล่นวิดีโอ, หรือกฎที่สงสัยว่าทำให้หน้าเพี้ยน
+      placeholder: |
+        - เห็นโฆษณาตรงไหน (เช่น ใต้ตัวเล่น, มุมขวาล่าง, ตอนกดเล่น)
+        - ทำขั้นตอนอย่างไรจึงเห็น
+        - ถ้าเป็นหน้าเพี้ยน เกิดหลังเปิด filter list นี้หรือไม่
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: ภาพหน้าจอ (ไม่บังคับ)
+      description: ลากไฟล์ภาพมาวางในช่องนี้
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: ตรวจสอบเบื้องต้นแล้ว
+      options:
+        - label: อัปเดต filter list ล่าสุดแล้ว (Refresh / Update now)
+          required: true
+        - label: ลองปิด filter list อื่นแล้วยังพบปัญหา
+          required: false
+        - label: ลองเปิดเว็บในหน้าต่างไม่ระบุตัวตน (incognito) แล้วยังพบปัญหา
+          required: false
