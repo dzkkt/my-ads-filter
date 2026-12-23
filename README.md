@@ -62,7 +62,7 @@ https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt
 
 ## 🌐 เว็บที่รองรับ
 
-ปัจจุบันบล็อกโฆษณาให้ **102 โดเมน** (อัปเดตล่าสุด 2026-12-21) — ดูรายชื่อทั้งหมดพร้อมหมวดหมู่ได้ที่ **[SITES.md](SITES.md)**
+ปัจจุบันบล็อกโฆษณาให้ **102 โดเมน** (อัปเดตล่าสุด 2026-12-23) — ดูรายชื่อทั้งหมดพร้อมหมวดหมู่ได้ที่ **[SITES.md](SITES.md)**
 
 | หมวด | จำนวน |
 |---|---:|
@@ -79,11 +79,11 @@ https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt
 
 | Type | Count | What it does |
 |---|---:|---|
-| Network | 115 | บล็อกวิดีโอโฆษณา/VAST, ป้ายและภาพโฆษณา, สคริปต์โฆษณา, ป๊อปอัป และลิงก์ย่อ (รวม SupJav ทุก server) |
+| Network | 135 | บล็อกวิดีโอโฆษณา/VAST, ป้ายและภาพโฆษณา, สคริปต์โฆษณา, ป๊อปอัป และลิงก์ย่อ (รวม SupJav ทุก server + popunder/ad networks ที่พบจาก audit 2026-12-23) |
 | Site-specific cosmetic | 101 | ซ่อนแบนเนอร์ แถบลอย ป๊อปอัป และคุกกี้บน 102 โดเมน |
-| Player-host & scriptlet rules | 16 | ซ่อนโฆษณา/ป๊อปอัปใน player iframe 9 hosts + `nowoif` และ `set-constant` (SupJav/LUC) |
+| Player-host & scriptlet rules | 17 | ซ่อนโฆษณา/ป๊อปอัปใน player iframe 9 hosts + `nowoif` (player hosts, SupJav, avkuy.net) และ `set-constant` (SupJav/LUC) |
 | Generic + exception | 2 | `##div.ads` และข้อยกเว้นสำหรับ MediaFire |
-| **Total** | **234** | **ครอบคลุม 102 โดเมน + 9 player hosts** |
+| **Total** | **255** | **ครอบคลุม 102 โดเมน + 9 player hosts** |
 
 ## 🐞 แจ้งปัญหา / ขอเพิ่มเว็บ
 

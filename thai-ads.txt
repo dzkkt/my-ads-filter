@@ -1,6 +1,6 @@
 ! Title: My Ads Filter
 ! Description: Ad-blocking rules for Thai streaming, anime, manga, and news websites.
-! Last modified: 2026-12-21
+! Last modified: 2026-12-23
 ! Expires: 7 days
 ! Homepage: https://github.com/dzkkt/my-ads-filter
 ! License: MIT
@@ -156,6 +156,32 @@
 ||luminscdn.xyz/js/dnsads.js$script
 ||luminscdn.xyz/js/pop.js$script
 !
+! --- 1.7 Ad networks, popunder & rotating ad hosts ------------
+! Re-audited 2026-12-23 (popup root-cause probe + live request audit).
+! Popunder / ad-provider networks
+||pemsrv.com^
+||popads.net^
+||popcash.net^
+||a-ads.com^
+! Rotating __clb zone ad scripts (avkuy.net) - clobberprocurertightwad.com calls window.open
+||clobberprocurertightwad.com^
+||endowmentoverhangutmost.com^
+||chaseherbalpasty.com^
+||chestgoingpunch.com^
+! Banner / VAST / popunder frames
+||manage.player24k.com^
+||tonytonychopper.com^
+||banner.sakuharuno.com^
+||cdn.bncloudfl.com^
+||trendbuzz.to^
+||rtbpop.openrtb-banner.com^
+||scarlexa.com^
+||nudeopal.com^
+||silkafter.com^
+||peachreel.com^
+||bartererfaxtingling.com^
+||premiumvertising.com^
+!
 ! ============================================================
 !  2. GENERIC COSMETIC
 !     Generic .ads hider; may hide real content on sites outside this
@@ -192,7 +218,7 @@ mediafire.com#@#div.ads
 ahdzero.com##.ads-banner, .ads-grid, .floating-ads
 ! Formerly: allinhd.com
 allinhd.co##div.adzz-2, div#ads_fix_footer
-alpha-hen.com##div.ez-ad-sticky
+alpha-hen.com##div.ez-ad-sticky, div.ez-ad-frame
 ! Formerly: anime-99.com
 ani-99.com##div.header-side
 ! Formerly: anime-no1.com
@@ -204,7 +230,7 @@ anime-seven.com##p.center_lnwphp, center:has(>a[target="_blank"])
 ! Formerly: animeyuzu.com, animewaku.com
 anime-waku.com##div.module_home_x, div[id^="animekimiads"], img.animekimi-banner, center:has(a[href^="https://cutt.ly/"])
 ! Formerly: animeyour.com, anime-your.com
-anime-you.com##div#head_ass, div.watch-bnn
+anime-you.com##div#head_ass, div.watch-bnn, div.ads_l_float, div.ads_r_float, div.ads_bottom
 ! Formerly: anime108.com
 anime108z.com##aside.ad, div.adc, div.adcen2, section.adlf2
 ! Formerly: animegojoz.com
@@ -236,7 +262,7 @@ doujinza.com##div#custom_html-6, div.c-footer-sidebar
 ! Formerly: dunung24.com
 dunung24.vip##div.elementor-widget-image:has(a[href^="http"]:not([href*="dunung24"]))
 ecchi-doujin.com##div.kln, div.ec-st, div.widget-info
-fairyanime.net##div#kosana-content, div[id^="floating-banner-container"]
+fairyanime.net##div#kosana-content, div#floating-banner-container, div#floating-banner-container-left, div[id^="floating-banner-container"]
 fin-manga.com##div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3, div.center_finmanga
 ! Formerly: flash-manga.com
 flash-manga.net##div.header-ads-section
@@ -324,6 +350,8 @@ onlysubthai.com##div.banner-ads-overlay
 rakhuay.com,golgiblub.com###popup-layer
 ! block window.open popups from player ad clicks
 onlysubthai.com,rakhuay.com,golgiblub.com,javdoob.com,moji.team-indy.net##+js(nowoif)
+! avkuy.net: rotating __clb popunder scripts call window.open (network blocks above + guard)
+avkuy.net##+js(nowoif)
 !
 ! --- SupJav.com players (evsishere / vvaassjjav / streamtape / allisonargueworker / luminscdn) ---
 ! Player frames: hide anti-adblock / ad overlay containers
