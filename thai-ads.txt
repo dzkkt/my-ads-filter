@@ -264,7 +264,7 @@ doujinza.com##div#custom_html-6, div.c-footer-sidebar
 ! Formerly: dunung24.com
 dunung24.vip##div.elementor-widget-image:has(a[href^="http"]:not([href*="dunung24"]))
 ecchi-doujin.com##div.kln, div.ec-st, div.widget-info
-fairyanime.net##div#kosana-content, div#floating-banner-container, div#floating-banner-container-left, div[id^="floating-banner-container"]
+fairyanime.net##div#kosana-content, div#floating-banner-container, div#floating-banner-container-left, div[id^="floating-banner-container"], img.kosana-banner
 fin-manga.com##div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3, div.center_finmanga
 ! Formerly: flash-manga.com
 flash-manga.net##div.header-ads-section
