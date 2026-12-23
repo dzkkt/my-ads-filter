@@ -79,11 +79,11 @@ https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt
 
 | Type | Count | What it does |
 |---|---:|---|
-| Network | 135 | บล็อกวิดีโอโฆษณา/VAST, ป้ายและภาพโฆษณา, สคริปต์โฆษณา, ป๊อปอัป และลิงก์ย่อ (รวม SupJav ทุก server + popunder/ad networks ที่พบจาก audit 2026-12-23) |
+| Network | 136 | บล็อกวิดีโอโฆษณา/VAST, ป้ายและภาพโฆษณา, สคริปต์โฆษณา, ป๊อปอัป และลิงก์ย่อ (รวม SupJav ทุก server + popunder/ad networks ที่พบจาก audit 2026-12-23) |
 | Site-specific cosmetic | 101 | ซ่อนแบนเนอร์ แถบลอย ป๊อปอัป และคุกกี้บน 102 โดเมน |
 | Player-host & scriptlet rules | 17 | ซ่อนโฆษณา/ป๊อปอัปใน player iframe 9 hosts + `nowoif` (player hosts, SupJav, avkuy.net) และ `set-constant` (SupJav/LUC) |
 | Generic + exception | 2 | `##div.ads` และข้อยกเว้นสำหรับ MediaFire |
-| **Total** | **255** | **ครอบคลุม 102 โดเมน + 9 player hosts** |
+| **Total** | **256** | **ครอบคลุม 102 โดเมน + 9 player hosts** |
 
 ## 🐞 แจ้งปัญหา / ขอเพิ่มเว็บ
 
