@@ -1,6 +1,6 @@
 # เว็บที่รองรับ
 
-อัปเดตล่าสุด: 2026-12-21 · **102 โดเมน** (นับโดเมนที่มีกฎอยู่ใน [`thai-ads.txt`](thai-ads.txt))
+อัปเดตล่าสุด: 2026-12-25 · **107 โดเมน** (นับโดเมนที่มีกฎอยู่ใน [`thai-ads.txt`](thai-ads.txt))
 
 > รายชื่อนี้บอกว่าเว็บใดมีกฎบล็อกโฆษณาในลิสต์ ไม่ได้หมายความว่าเว็บเหล่านั้นสนับสนุนหรือเกี่ยวข้องกับ repo นี้  
 > หลายเว็บมีเนื้อหา 18+ และบางเว็บอาจมีประเด็นด้านลิขสิทธิ์ — โปรดใช้วิจารณญาณในการเข้าชม
@@ -11,8 +11,8 @@
 | [📺 อนิเมะ](#user-content-anime) | 21 |
 | [📚 มังงะ & โดจิน](#user-content-manga) | 36 |
 | [📰 ข่าว & ทีวี](#user-content-news) | 7 |
-| [🔞 ผู้ใหญ่ 18+ (AV / Hentai / เรื่องเล่า)](#user-content-adult) | 22 |
-| **รวม** | **102** |
+| [🔞 ผู้ใหญ่ 18+ (AV / Hentai / เรื่องเล่า)](#user-content-adult) | 27 |
+| **รวม** | **107** |
 
 ---
 
@@ -42,9 +42,9 @@
 
 <a id="adult"></a>
 
-## 🔞 ผู้ใหญ่ 18+ (AV / Hentai / เรื่องเล่า) (22)
+## 🔞 ผู้ใหญ่ 18+ (AV / Hentai / เรื่องเล่า) (27)
 
-`24-jav.com` · `alpha-hen.com` · `avhdpa.com` · `avj-th.com` · `avkuy.com` · `avkuy.net` · `avsubthai.website` · `avxee.com` · `hanimesubth.com` · `hentaithai.net` · `javcub.org` · `javded.org` · `javmost2.video` · `javwow.com` · `javyed.org` · `mjav24.com` · `sawstory.com` · `story.xn--72c8cbhnqt2b5aq9gce9he.com` · `supjav.com` · `thai-hentai.com` · `xn--42c3ewb3b.com` · `xn--72c9a2acwqrc6b9as0ie8hf.com`
+`24-jav.com` · `alpha-hen.com` · `avhdpa.com` · `avj-th.com` · `avkuy.com` · `avkuy.net` · `avsubthai.website` · `avthai.org` · `avxee.com` · `hanimesubth.com` · `hentaithai.net` · `jav037.com` · `javcub.org` · `javded.org` · `javmost2.video` · `javwow.com` · `javwow.net` · `javyed.org` · `mjav24.com` · `pornfreehd.com` · `sawstory.com` · `story.xn--72c8cbhnqt2b5aq9gce9he.com` · `supjav.com` · `thai-hentai.com` · `xn--42c3ewb3b.com` · `xn--72c9a2acwqrc6b9as0ie8hf.com` · `xn--z3ckh5b.com`
 
 ---
 
@@ -52,4 +52,4 @@
 
 - `doujin89.com` และ `doujin89.net` นับเป็น 2 โดเมน (อยู่หมวดมังงะ & โดจิน) — ปัจจุบันเนื้อหาหลักให้บริการที่ `doujin89.net`
 - โดเมนเก่า/ชื่อเดิมของแต่ละเว็บดูได้จากคอมเมนต์ `Formerly:` ใน [`thai-ads.txt`](thai-ads.txt)
-- ตัวเลข 102 โดเมนตรงกับกฎ site-specific ใน `thai-ads.txt` ณ วันที่อัปเดต
+- ตัวเลข 107 โดเมนตรงกับกฎ site-specific ใน `thai-ads.txt` ณ วันที่อัปเดต

@@ -1,6 +1,6 @@
 ! Title: My Ads Filter
 ! Description: Ad-blocking rules for Thai streaming, anime, manga, and news websites.
-! Last modified: 2026-12-23
+! Last modified: 2026-12-25
 ! Expires: 7 days
 ! Homepage: https://github.com/dzkkt/my-ads-filter
 ! License: MIT
@@ -184,6 +184,21 @@
 ||bartererfaxtingling.com^
 ||premiumvertising.com^
 !
+! --- 1.8 New sites (audit 2026-12-25) -------------------------
+! xn--z3ckh5b.com: page ad slots + upnerd player ad data (keep rfr.darkadv.com/asplayer player libs)
+||88traffic.com^
+||linkads.darkadv.com^
+||jsonads.upnerd.net^
+||rfr.darkadv.com/clip/*
+! javwow.net: azxver player VAST tag + ad-media fallback
+||azxver.com/vast/*
+||pizaplay.com^$media,redirect=noop-1s.mp4,third-party
+! avthai.org: ads-non plugin loader + cached banner JSON
+||avthai.org/wp-content/plugins/ads-non/loader.js
+||avthai.org/wp-content/uploads/ads-non-cache/*
+! jav037.com: third in-player ad clip -> 1s no-op fallback
+||jav037.com/wp-content/uploads/2026/10/dark.mp4$media,redirect=noop-1s.mp4
+!
 ! ============================================================
 !  2. GENERIC COSMETIC
 !     Generic .ads hider; may hide real content on sites outside this
@@ -249,6 +264,7 @@ avkuy.com##div#ads_03, div#ads_04, div#ads_05, div#ads_06, div#ads_07, div#ads_0
 avkuy.net##div.b-ads, div.ads-banner
 ! Formerly: avsubthai.com, avsubthai.men, avsubth.com
 avsubthai.website##div#ads-header, div#ads-slide, div#ads-single
+avthai.org##aside.adsnon-zone, div#adsnon-float, div#videoAdContainer, div#ad, button#directSkip, div#skipBox
 avxee.com##div#ads_01, div#ads_02, div#ads_03, div#ads_04, div#ads_05, div.floating_content, center
 ! Formerly: baan-series.org
 baan-series.net##.ad-row, .ad-box
@@ -277,10 +293,14 @@ hanimesubth.com##img.img-ads
 hentaithai.net##div.banner-viewport, div.banner-viewport-side
 ! Formerly: anime-hit.com
 hit-anime.com###watch-btn, .watch-bnn, div#head_ads, div#adsR, div#ads_bottom
+jav037.com##div.ttads-zone, div.ttads-float, div.ttads-top, div#ttads-cta, a#ttads-overlay, div#ttads-gate
+jav037.com##div#ttads-asplayer:style(display: none !important)
+jav037.com##div#player-torotube:style(display: block !important)
 javcub.org##div.floating_content, center
 javded.org##div.floating_content, center
 javmost2.video##div.only-cen, div.bcm-ads, div#custom-promo-popup-overlay, button.btn-skip
 javwow.com##div.banner-grid-container, div#ads_02, div#ads_03, div#ads_04, div#ads_05, div#ads_06, div#ads_08, div#ads_09
+javwow.net##aside.ad, div.adcen, div#banner-left
 javyed.org##div.floating_content, center
 khaosod.co.th##div.pdpa-wrapper, div.ads_position_wrapper
 kuromanganow.com##div.center_kuromanganow
@@ -308,6 +328,7 @@ opuree.com##a[rel="nofollow external"]
 oredoujin.com##div#content>div.wrapper>center, div.copyright
 pantip.com##div.pt-snackbar
 ped-manga.com##div.dessert-frame, div#wbnn
+pornfreehd.com##section#custom_html-2, img.banner
 posttoday.com##div#pdpa-mini-banner, div#pdpa-consent-overlay, div#pdpa-consent-modal
 prachatai.com##div.banner-pct-leaderboard
 ! Formerly: rose-manga.com
@@ -332,6 +353,7 @@ v8hd-movies.com##div.row-kodsana, div.row-kodsana-container, div.row-kodsana.pag
 ! Formerly: sc24.com
 xn--42c3ewb3b.com##center, div.side-skyscraper, a#ad-overlay
 xn--72c9a2acwqrc6b9as0ie8hf.com##section#block-8, section#block-9, section#block-10
+xn--z3ckh5b.com##div.rdads-zone, div.rdads-slider, a.rdads-link, img.rdads-ad-img, img.rdads-side-img, img.rdads-bottom-img
 ! Formerly: cartoon-th.com, zen-manga.com
 zen-manga.net##div.kln, div.dessert-frame
 
