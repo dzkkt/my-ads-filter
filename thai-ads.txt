@@ -365,6 +365,7 @@ toonhunter.com##div.kln, div.ads-info, div.th-ban
 up-manga.com##div.center_upmanga, div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3
 ! Formerly: v8-hd.com, v8-hdd.com
 v8hd-movies.com##div.row-kodsana, div.row-kodsana-container, div.row-kodsana.page_margin_top
+xn--12cai0e6a3jb8i.com##.banner-row, .happy-under-player, .happy-under-player-mobile, .happy-sidebar, .happy-footer, .happy-footer-mobile, main.site-main > div[style*="flex-direction"], .elementor-widget-image:has(a[href^="http"]:not([href*="xn--12cai0e6a3jb8i.com"]))
 ! Formerly: sc24.com
 xn--42c3ewb3b.com##center, div.side-skyscraper, a#ad-overlay
 xn--72c9a2acwqrc6b9as0ie8hf.com##section#block-8, section#block-9, section#block-10
