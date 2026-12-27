@@ -1,6 +1,6 @@
 ! Title: My Ads Filter
 ! Description: Ad-blocking rules for Thai streaming, anime, manga, and news websites.
-! Last modified: 2026-12-25
+! Last modified: 2026-12-27
 ! Expires: 7 days
 ! Homepage: https://github.com/dzkkt/my-ads-filter
 ! License: MIT
@@ -354,6 +354,7 @@ v8hd-movies.com##div.row-kodsana, div.row-kodsana-container, div.row-kodsana.pag
 xn--42c3ewb3b.com##center, div.side-skyscraper, a#ad-overlay
 xn--72c9a2acwqrc6b9as0ie8hf.com##section#block-8, section#block-9, section#block-10
 xn--z3ckh5b.com##div.rdads-zone, div.rdads-slider, a.rdads-link, img.rdads-ad-img, img.rdads-side-img, img.rdads-bottom-img
+yedxjav.com##div.banner-row, div.ads-floating-group, div.ads-side-container, div#ads-bottom-floating, div#rt-ad-overlay, div#rt-preroll-wrap, div#rt-start-overlay
 ! Formerly: cartoon-th.com, zen-manga.com
 zen-manga.net##div.kln, div.dessert-frame
 
