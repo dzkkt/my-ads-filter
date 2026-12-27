@@ -1,6 +1,6 @@
 ! Title: My Ads Filter
 ! Description: Ad-blocking rules for Thai streaming, anime, manga, and news websites.
-! Last modified: 2026-12-27
+! Last modified: 2026-12-28
 ! Expires: 7 days
 ! Homepage: https://github.com/dzkkt/my-ads-filter
 ! License: MIT
@@ -199,6 +199,15 @@
 ! jav037.com: third in-player ad clip -> 1s no-op fallback
 ||jav037.com/wp-content/uploads/2026/10/dark.mp4$media,redirect=noop-1s.mp4
 !
+! --- 1.9 New sites (audit 2026-12-28) -------------------------
+! 037hd4k.com: ad clip in embed wrapper (googles.video already redirected above)
+||sv1.cdnbm168.xyz/ads/*$media,redirect=noop-1s.mp4,third-party
+! 9.9nung.com: ads-non loader + cached banner JSON
+||9.9nung.com/m9-assets/ui-v2.25.js
+||9.9nung.com/wp-content/uploads/m9-data/*
+! 24hd.fun: third in-player ad clip (googles.video/cdend.com already redirected above)
+||thaitop20.com/videos/wy88.mp4$media,redirect=noop-1s.mp4,third-party
+!
 ! ============================================================
 !  2. GENERIC COSMETIC
 !     Generic .ads hider; may hide real content on sites outside this
@@ -215,6 +224,7 @@ mediafire.com#@#div.ads
 037-anime.com##div.vipx-grid
 ! Formerly: 037hdtv.com
 037-hd.co##div.vipx-grid
+037hd4k.com##.au-ad
 ! Formerly: 037hddmovie.com
 037-hddmovies.com##div.c037-placement
 037am.com##div.list-bbr
@@ -226,11 +236,13 @@ mediafire.com#@#div.ads
 ! Formerly: 24-hd.com, 24-hdmovie.com
 24-hdr.com##div.adcen, aside.ad, div.adhl, div.adl, div.content-site
 24-jav.com##div.only-cen, div.server, div.bcm-ads, div#custom-promo-popup-overlay, button.btn-skip
+24hd.fun##.elementor-widget-image:has(a[href^="http"]:not([href*="24hd.fun"])), .elementor-widget-image:has(img[src*="200-270"]), .elementor-widget-image:has(img[src*="200-5803"]), .elementor-widget-image:has(img[src*="image-1024x262"]), aside#mhd-floating-banners, .mhd-float-side
 ! Formerly: 24hd.net
 24hd.today##div.elementor-widget-image:has(a[href^="http"]:not([href*="24hd.today"]))
 ! Formerly: 25-hd.com
 25-hdd.com##div.banner, div.player-promo-box, div.sidebar-banner-left, div.sidebar-banner-right
 77-hd.com##div.main-banner-wrap, div.sidebar-banner, div.banner
+9.9nung.com##aside.adsnon-zone, picture.adsnon-first-paint, div#adsnon-float, div#adsplayer, div#skipBtn
 ! Formerly: shibaanime.com
 ahdzero.com##.ads-banner, .ads-grid, .floating-ads
 ! Formerly: allinhd.com
@@ -266,6 +278,7 @@ avkuy.net##div.b-ads, div.ads-banner
 avsubthai.website##div#ads-header, div#ads-slide, div#ads-single
 avthai.org##aside.adsnon-zone, div#adsnon-float, div#videoAdContainer, div#ad, button#directSkip, div#skipBox
 avxee.com##div#ads_01, div#ads_02, div#ads_03, div#ads_04, div#ads_05, div.floating_content, center
+awesoroohd.com##.elementor-widget-image:has(a[href^="http"]:not([href*="awesoroohd.com"]))
 ! Formerly: baan-series.org
 baan-series.net##.ad-row, .ad-box
 black-manga.com##div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3, div.center_blackmanga
@@ -307,6 +320,7 @@ kuromanganow.com##div.center_kuromanganow
 ! Formerly: lnwanime.com
 lnwani-me.com##img.img-fluid
 madoo-manga.com##a[rel="nofollow noopener"]
+mampost-hd.co##.ads-above-single-player, .ads-above-single, .ads-below-single, #ads_fix_footer
 manga-d.com##div.banner-hub, div.banner-hub-popup
 manga-lc.net##div#block-34
 mangakimi.com##div.header-ads-section
@@ -318,6 +332,7 @@ miku-doujin.com##div.mb-3.text-center
 mjav24.com###avjb-top, #avjb-under, #avjb-left, #avjb-right
 ! Formerly: movie2thai.com
 movie22thai.com##div[itemprop="banner"], aside#custom_html-2
+movie2free.co##.mf-ads
 murim-manga.com##div.dessert-frame, div#ads_fox_bottom
 nano-manga.com##div#sticky-ads-bottom, div#sticky-ads-bottom2, div#sticky-ads-bottom3, div.center, div#text-5
 niceoppai.net##div.widget_text.top_page, li#text-6

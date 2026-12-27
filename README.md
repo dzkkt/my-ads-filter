@@ -62,16 +62,16 @@ https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt
 
 ## 🌐 เว็บที่รองรับ
 
-ปัจจุบันบล็อกโฆษณาให้ **108 โดเมน** (อัปเดตล่าสุด 2026-12-27) — ดูรายชื่อทั้งหมดพร้อมหมวดหมู่ได้ที่ **[SITES.md](SITES.md)**
+ปัจจุบันบล็อกโฆษณาให้ **114 โดเมน** (อัปเดตล่าสุด 2026-12-28) — ดูรายชื่อทั้งหมดพร้อมหมวดหมู่ได้ที่ **[SITES.md](SITES.md)**
 
 | หมวด | จำนวน |
 |---|---:|
-| 🎬 หนัง & ซีรีส์ | 16 |
+| 🎬 หนัง & ซีรีส์ | 22 |
 | 📺 อนิเมะ | 21 |
 | 📚 มังงะ & โดจิน | 36 |
 | 📰 ข่าว & ทีวี | 7 |
 | 🔞 ผู้ใหญ่ 18+ (AV / Hentai / เรื่องเล่า) | 28 |
-| **รวม** | **108** |
+| **รวม** | **114** |
 
 > บางเว็บในลิสต์มีเนื้อหา 18+ และโดเมนบางส่วนอาจมีประเด็นด้านลิขสิทธิ์ — โปรดใช้วิจารณญาณในการเข้าชม
 
@@ -79,11 +79,11 @@ https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt
 
 | Type | Count | What it does |
 |---|---:|---|
-| Network | 145 | บล็อกวิดีโอโฆษณา/VAST, ป้ายและภาพโฆษณา, สคริปต์โฆษณา, ป๊อปอัป และลิงก์ย่อ (รวม SupJav ทุก server + ad networks/player ad data ที่พบจาก audit 2026-12-23 และ 2026-12-25) |
-| Site-specific cosmetic | 109 | ซ่อนแบนเนอร์ แถบลอย ป๊อปอัป และคุกกี้บน 108 โดเมน (รวม `:style()` เปิด content player ของ jav037) |
+| Network | 149 | บล็อกวิดีโอโฆษณา/VAST, ป้ายและภาพโฆษณา, สคริปต์โฆษณา, ป๊อปอัป และลิงก์ย่อ (รวม SupJav ทุก server + ad networks/player ad data ที่พบจาก audit 2026-12-23, 2026-12-25 และ 2026-12-28) |
+| Site-specific cosmetic | 115 | ซ่อนแบนเนอร์ แถบลอย ป๊อปอัป และคุกกี้บน 114 โดเมน (รวม `:style()` เปิด content player ของ jav037) |
 | Player-host & scriptlet rules | 17 | ซ่อนโฆษณา/ป๊อปอัปใน player iframe 9 hosts + `nowoif` (player hosts, SupJav, avkuy.net) และ `set-constant` (SupJav/LUC) |
 | Generic + exception | 2 | `##div.ads` และข้อยกเว้นสำหรับ MediaFire |
-| **Total** | **273** | **ครอบคลุม 108 โดเมน + 9 player hosts** |
+| **Total** | **283** | **ครอบคลุม 114 โดเมน + 9 player hosts** |
 
 ## 🐞 แจ้งปัญหา / ขอเพิ่มเว็บ
 
