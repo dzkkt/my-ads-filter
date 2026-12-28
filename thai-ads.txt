@@ -227,6 +227,12 @@
 ||9doujin.com/wp-content/uploads/ads/*$image
 ! toonhunter.com: adsok impression beacon (publisher script already blocked above)
 ||get.adsok.co^$domain=toonhunter.com
+! god-manga.com: first-party ad images -> transparent 1x1 (prevents banner flash before cosmetic CSS)
+/^https?:\/\/god-manga\.com\/wp-content\/uploads\/\d{4}\/\d{2}\/(?:UPPTV.*|Autunaaa|PGW44|PGK44|2Gift|god-bann|god-km|67bad347686ae|69cef20c05c6526849c98e61a2d93945|8ae4731c297d9252f792943e63bf994d|a9c0e4bfedc131c8c70c0670d570efac|b3b041404d45597ecdd4755d6056957c|auto1up|123FAZ|67f15c27|ball2026|[^/]*-728x200-1)\.(?:gif|png|webp)$/$image,redirect=1x1.gif,domain=god-manga.com
+||god-manga.com/wp-content/uploads/2026/12/1-1.gif$image,redirect=1x1.gif,domain=god-manga.com
+! hxhani.com / h-ani.com: rotating __clb ad loader (bn.js) seen as bartererfaxtingling.com and detoxifylagoonsnugness.com
+||detoxifylagoonsnugness.com^
+*/bn.js$script,third-party,domain=hxhani.com|h-ani.com
 !
 ! ============================================================
 !  2. GENERIC COSMETIC
@@ -333,7 +339,8 @@ hentaithai.com##.banner-viewport, .banner-viewport-side, .banner-content, .banne
 hentaithai.net##div.banner-viewport, div.banner-viewport-side, .sidebar-banner-sticky
 ! Formerly: anime-hit.com
 hit-anime.com###watch-btn, .watch-bnn, div#head_ads, div#adsR, div#ads_bottom
-hxhani.com,h-ani.com##.ads-900x250, .ads-300x100, .rowfix, #sticky-eat-bottom, #doujinz
+hxhani.com,h-ani.com##.ads-900x250, .ads-300x100, .rowfix, #sticky-eat-bottom, #doujinz, div[id^="__clb-spot"], div.center_2dth:has(> div[id^="__clb-spot"])
+hxhani.com,h-ani.com##.card-comments #disqus_thread:style(min-height: 0 !important)
 jav037.com##div.ttads-zone, div.ttads-float, div.ttads-top, div#ttads-cta, a#ttads-overlay, div#ttads-gate
 jav037.com##div#ttads-asplayer:style(display: none !important)
 jav037.com##div#player-torotube:style(display: block !important)
