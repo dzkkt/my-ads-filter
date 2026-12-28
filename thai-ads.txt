@@ -333,7 +333,7 @@ hentaithai.com##.banner-viewport, .banner-viewport-side, .banner-content, .banne
 hentaithai.net##div.banner-viewport, div.banner-viewport-side, .sidebar-banner-sticky
 ! Formerly: anime-hit.com
 hit-anime.com###watch-btn, .watch-bnn, div#head_ads, div#adsR, div#ads_bottom
-hxhani.com,h-ani.com##.ads-900x250, .ads-300x100, .rowfix, #sticky-eat-bottom
+hxhani.com,h-ani.com##.ads-900x250, .ads-300x100, .rowfix, #sticky-eat-bottom, #doujinz
 jav037.com##div.ttads-zone, div.ttads-float, div.ttads-top, div#ttads-cta, a#ttads-overlay, div#ttads-gate
 jav037.com##div#ttads-asplayer:style(display: none !important)
 jav037.com##div#player-torotube:style(display: block !important)
@@ -383,7 +383,7 @@ rose-manga.net##div.kln, div.dessert-frame
 sawstory.com##div.adx_bottom, div.x_ax, iframe[src*="magsrv.com"], img.aligncenter[src*="image.cdend.com"]
 ! Formerly: serie-days.com
 seriedays-z.com##aside.ad, div.adhl, div.adb, div.adl
-sksman.com##div.kln, div#j5hnya6ff1lw
+sksman.com##div.kln, div#j5hnya6ff1lw, body > div:has(> .sk-fl), #sidebar > div.section > div:has(> a > img)
 ! Formerly: slow-manga.com
 slowmanga.net##div.header-ads-section
 speed-doujin.com##div.kln, div.dessert-frame, div.tt_bfx
