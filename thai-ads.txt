@@ -208,6 +208,26 @@
 ! 24hd.fun: third in-player ad clip (googles.video/cdend.com already redirected above)
 ||thaitop20.com/videos/wy88.mp4$media,redirect=noop-1s.mp4,third-party
 !
+! --- 1.10 Doujin/manga batch (audit 2026-12-28) --------------
+! Adsterra / ExoClick-family ad units seen on hentaithai*, doujin-th*, hxhani
+||adtng.com^
+||sexchatters.com^
+||cdn-fc.com^
+||fh-wgt.com^
+||pushub.net^
+! Doujin Thai network: first-party ad loader (/nb/ = ExoLoader) + ad frames (/banner/)
+||hentaithai.com/nb/*
+||hentaithai.com/banner/*
+||hentaithai.net/nb/*
+||doujin-thai.com/nb/*
+||doujin-th.com/nb/*
+||doujin-th.com/banner/*
+! 9doujin.com: Ads Non loader + JSON cache + ad images (same plugin as 9.9nung)
+||9doujin.com/wp-content/*ads-non*
+||9doujin.com/wp-content/uploads/ads/*$image
+! toonhunter.com: adsok impression beacon (publisher script already blocked above)
+||get.adsok.co^$domain=toonhunter.com
+!
 ! ============================================================
 !  2. GENERIC COSMETIC
 !     Generic .ads hider; may hide real content on sites outside this
@@ -243,6 +263,7 @@ mediafire.com#@#div.ads
 25-hdd.com##div.banner, div.player-promo-box, div.sidebar-banner-left, div.sidebar-banner-right
 77-hd.com##div.main-banner-wrap, div.sidebar-banner, div.banner
 9.9nung.com##aside.adsnon-zone, picture.adsnon-first-paint, div#adsnon-float, div#adsplayer, div#skipBtn
+9doujin.com##aside.adsnon-zone, div#adsnon-float
 ! Formerly: shibaanime.com
 ahdzero.com##.ads-banner, .ads-grid, .floating-ads
 ! Formerly: allinhd.com
@@ -286,9 +307,14 @@ ch3plus.com###cookie_policy
 chibi-manga.com##div.kln, div.dessert-frame, div.tt_bfx
 dark-manga.com##div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3, div.center_darkmanga
 doujin-lc.net##div.text-centerd, div.floating_content, div#block-18
+doujin-new.com##.okam-top, div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3
+doujin-th.com##iframe.banner_sidebar, iframe[src*="/banner/"], div.col-xs-12.col-sm-12.col-md-4.col-lg-4:has(> iframe[src*="/banner/"]), div.row:has(> iframe[src*="/banner/"])
+doujin-thai.com##.dt-ad, .dt-ad-float-m, .dt-ad-float-d
+doujin69.com##div.kln, div.dessert-frame, div.copyright
 ! Formerly: doujin89.com (content now served from doujin89.net; both hosts covered)
 doujin89.net,doujin89.com##div.kln, div.dj-cn, div.widget-info
 doujinmoon.com##div.kln, div.ec-st, div.widget-info
+doujinx-h.com##div.center, div#sticky-ads-bottom, div#sticky-ads-bottom2, div#sticky-ads-bottom3
 doujinza.com##div#custom_html-6, div.c-footer-sidebar
 ! Formerly: dunung24.com
 dunung24.vip##div.elementor-widget-image:has(a[href^="http"]:not([href*="dunung24"]))
@@ -300,12 +326,14 @@ flash-manga.net##div.header-ads-section
 ! Formerly: go-manga.com
 go-mangax.com##div.center_gomanga, div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3
 god-doujin.com##div.ads-info, div.gd-ban
-god-manga.com##div.kln, div.dessert-frame, div.copyright
+god-manga.com##div.kln, div.dessert-frame, div.copyright, header.header > center
 goseries4k.com##div.vipx-grid
 hanimesubth.com##img.img-ads
-hentaithai.net##div.banner-viewport, div.banner-viewport-side
+hentaithai.com##.banner-viewport, .banner-viewport-side, .banner-content, .banner-content-side, .sidebar-banner-sticky, .panning-banner-wrapper, .banner-wrapper-728, .after-banner-section, .side-banner, div.col-12.col-md-4:has(iframe[src*="/banner/"]), div.iframe-max-width-wrapper:has(iframe[src*="/banner/"]), div.iframe-responsive-wrapper:has(iframe[src*="/banner/"]), div.d-md-none.text-center:has(iframe[src*="/banner/"])
+hentaithai.net##div.banner-viewport, div.banner-viewport-side, .sidebar-banner-sticky
 ! Formerly: anime-hit.com
 hit-anime.com###watch-btn, .watch-bnn, div#head_ads, div#adsR, div#ads_bottom
+hxhani.com,h-ani.com##.ads-900x250, .ads-300x100, .rowfix, #sticky-eat-bottom
 jav037.com##div.ttads-zone, div.ttads-float, div.ttads-top, div#ttads-cta, a#ttads-overlay, div#ttads-gate
 jav037.com##div#ttads-asplayer:style(display: none !important)
 jav037.com##div#player-torotube:style(display: block !important)
@@ -316,6 +344,7 @@ javwow.com##div.banner-grid-container, div#ads_02, div#ads_03, div#ads_04, div#a
 javwow.net##aside.ad, div.adcen, div#banner-left
 javyed.org##div.floating_content, center
 khaosod.co.th##div.pdpa-wrapper, div.ads_position_wrapper
+kk-manga.com##div.kln
 kuromanganow.com##div.center_kuromanganow
 ! Formerly: lnwanime.com
 lnwani-me.com##img.img-fluid
@@ -336,13 +365,16 @@ movie2free.co##.mf-ads
 murim-manga.com##div.dessert-frame, div#ads_fox_bottom
 nano-manga.com##div#sticky-ads-bottom, div#sticky-ads-bottom2, div#sticky-ads-bottom3, div.center, div#text-5
 niceoppai.net##div.widget_text.top_page, li#text-6
+ntr-manga.net##div.ntr-ads, div.header-ads-section
 ! Formerly: nung2hdd.com
 nung2-hdd.com##div.rIdV-top-end, div.rIdV-mid, div.rIdV-mid-end
+ok-doujinx.com##div.center, div#sticky-ads-bottom, div#sticky-ads-bottom2, div#sticky-ads-bottom3
 one31.net##div#onetrust-banner-sdk
 opuree.com##a[rel="nofollow external"]
-oredoujin.com##div#content>div.wrapper>center, div.copyright
+oredoujin.com##div#content>div.wrapper>center, div.copyright, div.floating_content, div.epwrapper > center:has(> a[href^="http"])
+oremanga.net##aside.pk
 pantip.com##div.pt-snackbar
-ped-manga.com##div.dessert-frame, div#wbnn
+ped-manga.com##div.dessert-frame, div#wbnn, div.copyright, div#content > div.wrapper:has(> center)
 pornfreehd.com##section#custom_html-2, img.banner
 posttoday.com##div#pdpa-mini-banner, div#pdpa-consent-overlay, div#pdpa-consent-modal
 prachatai.com##div.banner-pct-leaderboard
@@ -351,8 +383,10 @@ rose-manga.net##div.kln, div.dessert-frame
 sawstory.com##div.adx_bottom, div.x_ax, iframe[src*="magsrv.com"], img.aligncenter[src*="image.cdend.com"]
 ! Formerly: serie-days.com
 seriedays-z.com##aside.ad, div.adhl, div.adb, div.adl
+sksman.com##div.kln, div#j5hnya6ff1lw
 ! Formerly: slow-manga.com
 slowmanga.net##div.header-ads-section
+speed-doujin.com##div.kln, div.dessert-frame, div.tt_bfx
 ! Formerly: speed-manga.net
 speed-manga.com##div.kln, div.dessert-frame, div.tt_bfx
 story.xn--72c8cbhnqt2b5aq9gce9he.com##div.lrs-banner, div.lrs-bwrap, div.lrs-bb, article.lrs-paper > section:has(a[href*="javsubhd.com"])
@@ -361,7 +395,7 @@ suba-anime.com##div.white_content2, div.white_content3, div.white_content02, div
 supjav.com##div.movv-ad
 thai-hentai.com##div#speed_sponser, div#sticky-ads-bottom, div.col-md-6 > a[href^="http"]:not([href*="thai-hentai.com"])
 toomtam-manga.com##div.dessert-frame
-toonhunter.com##div.kln, div.ads-info, div.th-ban
+toonhunter.com##div.kln, div.ads-info, div.th-ban, div.floating_content, img.button_float, div.custom-promo-overlay
 up-manga.com##div.center_upmanga, div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3
 ! Formerly: v8-hd.com, v8-hdd.com
 v8hd-movies.com##div.row-kodsana, div.row-kodsana-container, div.row-kodsana.page_margin_top
