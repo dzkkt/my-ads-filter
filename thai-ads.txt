@@ -1,6 +1,7 @@
+[Adblock Plus 2.0]
 ! Title: My Ads Filter
 ! Description: Ad-blocking rules for Thai streaming, anime, manga, news, and game/ROM websites.
-! Last modified: 2026-12-29
+! Last modified: 2026-12-30
 ! Expires: 7 days
 ! Homepage: https://github.com/dzkkt/my-ads-filter
 ! License: MIT
