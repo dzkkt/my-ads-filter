@@ -62,7 +62,7 @@ https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt
 
 ## 🌐 เว็บที่รองรับ
 
-ปัจจุบันบล็อกโฆษณาให้ **130 โดเมน** (อัปเดตล่าสุด 2026-12-28) — ดูรายชื่อทั้งหมดพร้อมหมวดหมู่ได้ที่ **[SITES.md](SITES.md)**
+ปัจจุบันบล็อกโฆษณาให้ **145 โดเมน** (อัปเดตล่าสุด 2026-12-29) — ดูรายชื่อทั้งหมดพร้อมหมวดหมู่ได้ที่ **[SITES.md](SITES.md)**
 
 | หมวด | จำนวน |
 |---|---:|
@@ -71,7 +71,8 @@ https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt
 | 📚 มังงะ & โดจิน | 48 |
 | 📰 ข่าว & ทีวี | 7 |
 | 🔞 ผู้ใหญ่ 18+ (AV / Hentai / เรื่องเล่า) | 32 |
-| **รวม** | **130** |
+| 🎮 เกม & ROM | 15 |
+| **รวม** | **145** |
 
 > บางเว็บในลิสต์มีเนื้อหา 18+ และโดเมนบางส่วนอาจมีประเด็นด้านลิขสิทธิ์ — โปรดใช้วิจารณญาณในการเข้าชม
 
@@ -79,11 +80,11 @@ https://raw.githubusercontent.com/dzkkt/my-ads-filter/main/thai-ads.txt
 
 | Type | Count | What it does |
 |---|---:|---|
-| Network | 167 | บล็อกวิดีโอโฆษณา/VAST, ป้ายและภาพโฆษณา, สคริปต์โฆษณา, ป๊อปอัป และลิงก์ย่อ (รวม SupJav ทุก server + ad networks/player ad data ที่พบจาก audit 2026-12-23, 2026-12-25 และ 2026-12-28) |
-| Site-specific cosmetic | 131 | ซ่อนแบนเนอร์ แถบลอย ป๊อปอัป และคุกกี้บน 130 โดเมน (รวม `:style()` เปิด content player ของ jav037) |
-| Player-host & scriptlet rules | 17 | ซ่อนโฆษณา/ป๊อปอัปใน player iframe 9 hosts + `nowoif` (player hosts, SupJav, avkuy.net) และ `set-constant` (SupJav/LUC) |
+| Network | 202 | บล็อกวิดีโอโฆษณา/VAST, ป้ายและภาพโฆษณา, สคริปต์โฆษณา, ป๊อปอัป และลิงก์ย่อ (รวม SupJav ทุก server + ad networks/player ad data ที่พบจาก audit 2026-12-23, 2026-12-25, 2026-12-28 และ 2026-12-29) |
+| Site-specific cosmetic | 142 | ซ่อนแบนเนอร์ แถบลอย ป๊อปอัป และคุกกี้บน 141 โดเมน (รวม `:style()` เปิด content player ของ jav037) |
+| Player-host & scriptlet rules | 18 | ซ่อนโฆษณา/ป๊อปอัปใน player iframe 9 hosts + `+js` 10 รายการ (`nowoif`, `set-constant`) |
 | Generic + exception | 2 | `##div.ads` และข้อยกเว้นสำหรับ MediaFire |
-| **Total** | **317** | **ครอบคลุม 130 โดเมน + 9 player hosts** |
+| **Total** | **364** | **ครอบคลุม 145 โดเมน + 9 player hosts** |
 
 ## 🐞 แจ้งปัญหา / ขอเพิ่มเว็บ
 

@@ -1,6 +1,6 @@
 ! Title: My Ads Filter
-! Description: Ad-blocking rules for Thai streaming, anime, manga, and news websites.
-! Last modified: 2026-12-28
+! Description: Ad-blocking rules for Thai streaming, anime, manga, news, and game/ROM websites.
+! Last modified: 2026-12-29
 ! Expires: 7 days
 ! Homepage: https://github.com/dzkkt/my-ads-filter
 ! License: MIT
@@ -234,6 +234,55 @@
 ||detoxifylagoonsnugness.com^
 */bn.js$script,third-party,domain=hxhani.com|h-ani.com
 !
+! --- 1.11 Games/ROM batch (audit 2026-12-29) -----------------
+! igg-games.com: first-party AdMaven loader, cloaked popunder/banner scripts, push service worker + detail-page ad script
+||igg-games.com/maven/av.js$script,domain=igg-games.com
+||igg-games.com/sw.js$script,domain=igg-games.com
+||consukultingeca.com^
+||ji.queachycorer.com^
+||dv5vwlgir0hsc.cloudfront.net^
+||d3gzvoml0v92ql.cloudfront.net^
+||werefilledwit.org^
+||anopportunitytost.info^
+! romslab.com / nswpedia.com: masked popunder loaders + AdMaven tracker pixels
+||d1pk6uu6wqrpce.cloudfront.net^
+||d1owuvqs9tkert.cloudfront.net^
+||xe.diapsidbuchloe.com^
+||pagedecipient.org^
+||eartismadeofl.org^
+||ukankingwithea.com^
+! ovagames.com: cloaked popunder/redirect scripts
+||lh.octonalheureka.com^
+||az.nebbuksigmate.com^
+! romsfun.com: masked popunder loader (in-page ad units hidden below)
+||ly.crowbarrinds.com^
+! wowroms.com: masked popunder scripts + first-party sponsored modal
+||fj.cortahewt.com^
+||totingdorking.com^
+||kp.deployskind.com^
+||wowroms.com/arkzup-modal/*$script,domain=wowroms.com
+! freeroms.com: popunder/ad scripts (acscdn already blocked above)
+||jscdnservices.com^
+||combatbaskstationery.com^
+||xy.felonesbeman.com^
+! nxbrew.net: full-page redirect + popunder + Adsterra sidebar widget
+||pn.outlinediabase.com^
+||bellnewyork.org^
+||cdn.ouo.io/js/full-page-script.js$script,domain=nxbrew.net
+! ziperto.com: Adsterra sidebar widget + popunder script (loads on first interaction)
+||hiibel.com^
+! vimm.net: Publift/Prebid ad stack (content-loader kept: blocking it triggers anti-adblock wall)
+||cdn.fuseplatform.net^$script,domain=vimm.net
+||html-load.com/loader.min.js$script,domain=vimm.net
+! not.ultranx.ru / taodung.com: Google AdSense scripts
+||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$script,domain=not.ultranx.ru|taodung.com
+||fundingchoicesmessages.google.com^$script,domain=not.ultranx.ru
+! love-games1.net: Yandex RTB ad loader + auto-placement
+||yandex.ru/ads/system/context.js$script,domain=love-games1.net
+||an.yandex.ru^$domain=love-games1.net
+! coolrom.com / freeroms.com: push-notification ad SDK
+||push-sdk.com^
+!
 ! ============================================================
 !  2. GENERIC COSMETIC
 !     Generic .ads hider; may hide real content on sites outside this
@@ -311,6 +360,7 @@ baan-series.net##.ad-row, .ad-box
 black-manga.com##div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3, div.center_blackmanga
 ch3plus.com###cookie_policy
 chibi-manga.com##div.kln, div.dessert-frame, div.tt_bfx
+coolrom.com##div#crOperaBar, a.cr-offer, a.cr-upg, a#crmb-fast
 dark-manga.com##div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3, div.center_darkmanga
 doujin-lc.net##div.text-centerd, div.floating_content, div#block-18
 doujin-new.com##.okam-top, div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3
@@ -341,6 +391,7 @@ hentaithai.net##div.banner-viewport, div.banner-viewport-side, .sidebar-banner-s
 hit-anime.com###watch-btn, .watch-bnn, div#head_ads, div#adsR, div#ads_bottom
 hxhani.com,h-ani.com##.ads-900x250, .ads-300x100, .rowfix, #sticky-eat-bottom, #doujinz, div[id^="__clb-spot"], div.center_2dth:has(> div[id^="__clb-spot"])
 hxhani.com,h-ani.com##.card-comments #disqus_thread:style(min-height: 0 !important)
+igg-games.com##div.widget_advads_ad_widget
 jav037.com##div.ttads-zone, div.ttads-float, div.ttads-top, div#ttads-cta, a#ttads-overlay, div#ttads-gate
 jav037.com##div#ttads-asplayer:style(display: none !important)
 jav037.com##div#player-torotube:style(display: block !important)
@@ -355,6 +406,7 @@ kk-manga.com##div.kln
 kuromanganow.com##div.center_kuromanganow
 ! Formerly: lnwanime.com
 lnwani-me.com##img.img-fluid
+love-games1.net##.csr-uniq1, #yandex_rtb_R-A-433789-1, #yandex_rtb_R-A-433789-3, #yandex_rtb_C-A-433789-2, #accordion .panel:has(#yandex_rtb_R-A-433789-1)
 madoo-manga.com##a[rel="nofollow noopener"]
 mampost-hd.co##.ads-above-single-player, .ads-above-single, .ads-below-single, #ads_fix_footer
 manga-d.com##div.banner-hub, div.banner-hub-popup
@@ -372,9 +424,12 @@ movie2free.co##.mf-ads
 murim-manga.com##div.dessert-frame, div#ads_fox_bottom
 nano-manga.com##div#sticky-ads-bottom, div#sticky-ads-bottom2, div#sticky-ads-bottom3, div.center, div#text-5
 niceoppai.net##div.widget_text.top_page, li#text-6
+not.ultranx.ru##.google-auto-placed, ins.adsbygoogle
+nswgf.com##.g.g-5
 ntr-manga.net##div.ntr-ads, div.header-ads-section
 ! Formerly: nung2hdd.com
 nung2-hdd.com##div.rIdV-top-end, div.rIdV-mid, div.rIdV-mid-end
+nxbrew.net###custom_html-2, body > div:has(img[src*="/plugins/chp-ads-block-detector/"])
 ok-doujinx.com##div.center, div#sticky-ads-bottom, div#sticky-ads-bottom2, div#sticky-ads-bottom3
 one31.net##div#onetrust-banner-sdk
 opuree.com##a[rel="nofollow external"]
@@ -385,6 +440,7 @@ ped-manga.com##div.dessert-frame, div#wbnn, div.copyright, div#content > div.wra
 pornfreehd.com##section#custom_html-2, img.banner
 posttoday.com##div#pdpa-mini-banner, div#pdpa-consent-overlay, div#pdpa-consent-modal
 prachatai.com##div.banner-pct-leaderboard
+romsfun.com###ad-unit-1, #ad-unit-2
 ! Formerly: rose-manga.com
 rose-manga.net##div.kln, div.dessert-frame
 sawstory.com##div.adx_bottom, div.x_ax, iframe[src*="magsrv.com"], img.aligncenter[src*="image.cdend.com"]
@@ -400,12 +456,15 @@ story.xn--72c8cbhnqt2b5aq9gce9he.com##div.lrs-banner, div.lrs-bwrap, div.lrs-bb,
 ! Formerly: anime-suba.com, anime-zuzu.com, animesusu.com
 suba-anime.com##div.white_content2, div.white_content3, div.white_content02, div.white_content03, div.figure02, div#light, div.img01 > a
 supjav.com##div.movv-ad
+taodung.com##body > div:has(> div > div > div#frame), .comment-top-ad
 thai-hentai.com##div#speed_sponser, div#sticky-ads-bottom, div.col-md-6 > a[href^="http"]:not([href*="thai-hentai.com"])
 toomtam-manga.com##div.dessert-frame
 toonhunter.com##div.kln, div.ads-info, div.th-ban, div.floating_content, img.button_float, div.custom-promo-overlay
 up-manga.com##div.center_upmanga, div#sticky-bottom, div#sticky-bottom2, div#sticky-bottom3
 ! Formerly: v8-hd.com, v8-hdd.com
 v8hd-movies.com##div.row-kodsana, div.row-kodsana-container, div.row-kodsana.page_margin_top
+vimm.net###ads, .sidebarContainer, #footerUnit
+wowroms.com##.arkzup-placement, #arkzup-picker
 xn--12cai0e6a3jb8i.com##.banner-row, .happy-under-player, .happy-under-player-mobile, .happy-sidebar, .happy-footer, .happy-footer-mobile, main.site-main > div[style*="flex-direction"], .elementor-widget-image:has(a[href^="http"]:not([href*="xn--12cai0e6a3jb8i.com"]))
 ! Formerly: sc24.com
 xn--42c3ewb3b.com##center, div.side-skyscraper, a#ad-overlay
@@ -414,6 +473,7 @@ xn--z3ckh5b.com##div.rdads-zone, div.rdads-slider, a.rdads-link, img.rdads-ad-im
 yedxjav.com##div.banner-row, div.ads-floating-group, div.ads-side-container, div#ads-bottom-floating, div#rt-ad-overlay, div#rt-preroll-wrap, div#rt-start-overlay
 ! Formerly: cartoon-th.com, zen-manga.com
 zen-manga.net##div.kln, div.dessert-frame
+ziperto.com###custom_html-2
 
 !
 ! ============================================================
@@ -434,6 +494,8 @@ rakhuay.com,golgiblub.com###popup-layer
 onlysubthai.com,rakhuay.com,golgiblub.com,javdoob.com,moji.team-indy.net##+js(nowoif)
 ! avkuy.net: rotating __clb popunder scripts call window.open (network blocks above + guard)
 avkuy.net##+js(nowoif)
+! coolrom.com: suppress Opera GX promo confirm() dialog
+coolrom.com##+js(set-constant, confirm, noopFunc)
 !
 ! --- SupJav.com players (evsishere / vvaassjjav / streamtape / allisonargueworker / luminscdn) ---
 ! Player frames: hide anti-adblock / ad overlay containers
