@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: My Ads Filter
 ! Description: Ad-blocking rules for Thai streaming, anime, manga, news, and game/ROM websites.
-! Last modified: 2026-12-30
+! Last modified: 2026-12-31
 ! Expires: 7 days
 ! Homepage: https://github.com/dzkkt/my-ads-filter
 ! License: MIT
@@ -284,6 +284,33 @@
 ! coolrom.com / freeroms.com: push-notification ad SDK
 ||push-sdk.com^
 !
+! --- 1.12 Tendoku / Downloadtanku batch (audit 2026-12-31) ----------
+! tendoku.com / downloadtanku.me fake-download buttons -> getintopcs.org TDS (rotating landing pages)
+||getintopcs.org^$all
+||lo4dstoragesx.shop^$all
+||glockpclow.xyz^$all
+||macoshub.store^$all
+||filemicrobeinterface.com^$all
+! Histats -> DatsCout -> mrktmtrcs + Lotame cookie-sync tracking flood
+||histats.com^$all
+||dtscout.com^$all
+||dtscdn.com^$all
+||dtssrv.com^$all
+||mrktmtrcs.net^$all
+||crwdcntrl.net^$all
+||newshinyd.com^$all
+||ozlinedsp.com^$all
+||yetansd.com^$all
+||onaudience.com^$all
+||rqtrk.eu^$all
+! link.downloadtanku.me: popunder/fingerprint loader (werefilledwit.org / eartismadeofl.org / ukankingwithea.com already in 1.11)
+||d2f5h9m0jmnhjh.cloudfront.net^
+||d1x8z4j3m8tru4.cloudfront.net^
+||dlvds9i67c60j.cloudfront.net^
+||enaightdecipie.com^
+! tendoku.com / downloadtanku.me: block third-party scripts and frames (content pages need zero)
+*$script,subdocument,third-party,domain=tendoku.com|downloadtanku.me
+!
 ! ============================================================
 !  2. GENERIC COSMETIC
 !     Generic .ads hider; may hide real content on sites outside this
@@ -373,6 +400,7 @@ doujin89.net,doujin89.com##div.kln, div.dj-cn, div.widget-info
 doujinmoon.com##div.kln, div.ec-st, div.widget-info
 doujinx-h.com##div.center, div#sticky-ads-bottom, div#sticky-ads-bottom2, div#sticky-ads-bottom3
 doujinza.com##div#custom_html-6, div.c-footer-sidebar
+downloadtanku.me,tendoku.com##button.file-download-btnn, button[onclick*="window.open"], .code-block-1, .idblog-banner-aftercontent
 ! Formerly: dunung24.com
 dunung24.vip##div.elementor-widget-image:has(a[href^="http"]:not([href*="dunung24"]))
 ecchi-doujin.com##div.kln, div.ec-st, div.widget-info
@@ -405,6 +433,7 @@ javyed.org##div.floating_content, center
 khaosod.co.th##div.pdpa-wrapper, div.ads_position_wrapper
 kk-manga.com##div.kln
 kuromanganow.com##div.center_kuromanganow
+linkcuy.com,link.downloadtanku.me##button.file-download-btnn
 ! Formerly: lnwanime.com
 lnwani-me.com##img.img-fluid
 love-games1.net##.csr-uniq1, #yandex_rtb_R-A-433789-1, #yandex_rtb_R-A-433789-3, #yandex_rtb_C-A-433789-2, #accordion .panel:has(#yandex_rtb_R-A-433789-1)
@@ -497,6 +526,8 @@ onlysubthai.com,rakhuay.com,golgiblub.com,javdoob.com,moji.team-indy.net##+js(no
 avkuy.net##+js(nowoif)
 ! coolrom.com: suppress Opera GX promo confirm() dialog
 coolrom.com##+js(set-constant, confirm, noopFunc)
+! tendoku.com: neutralize fake-download inline window.open() buttons (not on link.downloadtanku.me: its first-click handler needs window.open for real links)
+tendoku.com##+js(nowoif)
 !
 ! --- SupJav.com players (evsishere / vvaassjjav / streamtape / allisonargueworker / luminscdn) ---
 ! Player frames: hide anti-adblock / ad overlay containers

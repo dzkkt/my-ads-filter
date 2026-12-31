@@ -1,6 +1,6 @@
 # เว็บที่รองรับ
 
-อัปเดตล่าสุด: 2026-12-29 · **145 โดเมน** (นับโดเมนที่มีกฎอยู่ใน [`thai-ads.txt`](thai-ads.txt))
+อัปเดตล่าสุด: 2026-12-31 · **149 โดเมน** (นับโดเมนที่มีกฎอยู่ใน [`thai-ads.txt`](thai-ads.txt))
 
 > รายชื่อนี้บอกว่าเว็บใดมีกฎบล็อกโฆษณาในลิสต์ ไม่ได้หมายความว่าเว็บเหล่านั้นสนับสนุนหรือเกี่ยวข้องกับ repo นี้  
 > หลายเว็บมีเนื้อหา 18+ และบางเว็บอาจมีประเด็นด้านลิขสิทธิ์ — โปรดใช้วิจารณญาณในการเข้าชม
@@ -12,8 +12,8 @@
 | [📚 มังงะ & โดจิน](#user-content-manga) | 48 |
 | [📰 ข่าว & ทีวี](#user-content-news) | 7 |
 | [🔞 ผู้ใหญ่ 18+ (AV / Hentai / เรื่องเล่า)](#user-content-adult) | 32 |
-| [🎮 เกม & ROM](#user-content-games) | 15 |
-| **รวม** | **145** |
+| [🎮 เกม & ROM](#user-content-games) | 19 |
+| **รวม** | **149** |
 
 ---
 
@@ -49,9 +49,9 @@
 
 <a id="games"></a>
 
-## 🎮 เกม & ROM (15)
+## 🎮 เกม & ROM (19)
 
-`coolrom.com` · `freeroms.com` · `igg-games.com` · `love-games1.net` · `not.ultranx.ru` · `nswgf.com` · `nswpedia.com` · `nxbrew.net` · `ovagames.com` · `romsfun.com` · `romslab.com` · `taodung.com` · `vimm.net` · `wowroms.com` · `ziperto.com`
+`coolrom.com` · `downloadtanku.me` · `freeroms.com` · `igg-games.com` · `link.downloadtanku.me` · `linkcuy.com` · `love-games1.net` · `not.ultranx.ru` · `nswgf.com` · `nswpedia.com` · `nxbrew.net` · `ovagames.com` · `romsfun.com` · `romslab.com` · `taodung.com` · `tendoku.com` · `vimm.net` · `wowroms.com` · `ziperto.com`
 
 ---
 
@@ -61,4 +61,5 @@
 - โดเมนเก่า/ชื่อเดิมของแต่ละเว็บดูได้จากคอมเมนต์ `Formerly:` ใน [`thai-ads.txt`](thai-ads.txt)
 - `h-ani.com` redirect ไป `hxhani.com` — ทั้งสองโดเมนใช้กฎเดียวกัน
 - `freeroms.com`, `nswpedia.com`, `ovagames.com` และ `romslab.com` ใช้กฎ network ร่วมโดยไม่มีกฎ cosmetic เฉพาะเว็บ; ส่วน `steamrip.com` ใช้กฎ network เดิม (`llvpn.com`, `luugy.com`, `rtmark.net`) ครอบคลุมอยู่แล้ว จึงไม่นับเป็นโดเมนใหม่
-- ตัวเลข 145 โดเมนตรงกับโดเมนทั้งหมดที่ครอบคลุมใน `thai-ads.txt` ณ วันที่อัปเดต (141 โดเมนมีกฎ cosmetic เฉพาะเว็บ + 4 โดเมนใช้กฎ network ร่วม)
+- `tendoku.com` และ `downloadtanku.me` เป็นเครือข่ายเดียวกัน; `linkcuy.com` และ `link.downloadtanku.me` เป็นหน้าดาวน์โหลดลิงก์กระจก (mirror) ของทั้งสองเว็บที่มีปุ่มล่อไปยัง TDS จึงนับรวมในหมวดเกม & ROM
+- ตัวเลข 149 โดเมนตรงกับโดเมนทั้งหมดที่ครอบคลุมใน `thai-ads.txt` ณ วันที่อัปเดต (145 โดเมนมีกฎ cosmetic เฉพาะเว็บ + 4 โดเมนใช้กฎ network ร่วม)
